@@ -26,7 +26,7 @@ The pipeline ensures data integrity and consistency, handles data cleaning, and 
 ## Tools
 
 * Python (Jupyter Notebooks)
-* Data Analysis Tools (Pandas, NumPy)
+* Data Analysis Tools (Pandas, NumPy, matplotlib)
 * Google Sheets for initial exploration
 * PostgreSQL for database management
 
