@@ -6,7 +6,7 @@ This project explores real-world data from New York City's public school system,
 
 The project is divided into four main parts. Each part contains the data sources, notebooks, and a summary including key findings.
 
-### 📊 [Incident Analysis](./incident_analysis)
+### 🏫 [Incident Analysis](./incident_analysis)
 
 Analyzes school safety reports from NYC public schools (2013-2016), exploring patterns in criminal and non-criminal incidents across different boroughs.
 
